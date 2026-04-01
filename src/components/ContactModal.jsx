@@ -30,7 +30,7 @@ export default function ContactModal({ isOpen, onClose }) {
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
           <a
-            href="tel:+94000000000"
+            href="tel:+94 77 354 7070"
             className="inline-flex items-center justify-center rounded-full bg-[#F5E400] px-8 py-4 text-center text-sm font-bold uppercase tracking-[0.18em] text-black transition hover:scale-105"
           >
             Call Now

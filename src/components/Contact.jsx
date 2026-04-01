@@ -35,7 +35,7 @@ export default function Contact() {
               <motion.a
                 whileHover={{ scale: 1.04, y: -2 }}
                 whileTap={{ scale: 0.98 }}
-                href="tel:+94000000000"
+                href="tel:+94 77 354 7070"
                 className="rounded-full bg-white px-8 py-4 text-center text-sm font-bold uppercase tracking-[0.18em] text-black transition"
               >
                 Call Now
